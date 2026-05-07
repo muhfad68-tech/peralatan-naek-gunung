@@ -1,0 +1,1 @@
+# peralatan-naek-gunung
